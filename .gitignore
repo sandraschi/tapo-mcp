@@ -12,3 +12,7 @@ native/gen/
 native/resources/*.exe
 native/binaries/*.exe
 *.bak
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
